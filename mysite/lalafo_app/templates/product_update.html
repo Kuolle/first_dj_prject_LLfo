@@ -1,0 +1,10 @@
+
+<form method="post">
+{% csrf_token %}
+{{ from.as_p }}
+
+<button type="submit">save</button>
+
+</form>
+
+<button><a href="{% url 'product_list' %}">back</a></button>

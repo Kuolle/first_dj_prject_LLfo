@@ -1,0 +1,18 @@
+
+
+<P>{{ i.category}}</P>
+<P>{{ i.product_name}}</P>
+<P>{{ i.owner}}</P>
+<P>{{ i.phone_number}}</P>
+<P>{{ i.price}}</P>
+<P>{{ i.description}}</P>
+<P>{{ i.product_image}}</P>
+<P>{{ i.address}}</P>
+
+<button><a href="{% url 'product_list' %}">back</a></button>
+<button><a href="{% url 'product_update' products.pk %}">Update</a></button>
+<button><a href="{% url 'product_delete' products.pk %}">delete</a></button>
+
+
+
+
